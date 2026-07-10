@@ -1,16 +1,36 @@
-# React + Vite
+# React Shopify 🛒
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern e-commerce website built using React, Vite, and Tailwind CSS.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://digvi2133-cpu.github.io/React-Shopify/
 
-## React Compiler
+## 📌 About The Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React Shopify is a frontend e-commerce application that provides a shopping experience with product browsing, categories, cart management, and a responsive user interface.
 
-## Expanding the Oxlint configuration
+The project is built to practice and demonstrate modern React concepts including components, React Router, Context API, and state management.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## ✨ Features
+
+- 🏠 Responsive homepage
+- 🛍️ Product listing
+- 🔎 Product browsing
+- 🛒 Add to cart functionality
+- ➕ Increase/decrease cart quantity
+- 🗑️ Remove products from cart
+- 📱 Responsive design
+- ⚡ Fast performance using Vite
+
+## 🛠️ Tech Stack
+
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
+- React Icons
+- Context API
+- JavaScript (ES6+)
+
+## 📂 Project Structure
